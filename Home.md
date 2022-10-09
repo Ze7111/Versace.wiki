@@ -1,4 +1,7 @@
 # Welcome to the Verscae-Programing-language wiki!
+
+***
+
 # Getting Started
 ## Installation
 - To install `Verscae` you must have `Python` installed on your computer. You can download it from [here](https://www.python.org/downloads/).
