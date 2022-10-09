@@ -11,7 +11,7 @@ if (condition) {
 - Example:
 ```Swift
 if name == "Jhon" {
-    out < "Hello, my name is Jhon" | red
+    out < "Hello, my name is Jhon" < red
 }
 ```
 
@@ -27,10 +27,10 @@ else if (condition) {
 - Example:
 ```Swift
 if name == "Jhon" {
-    out < "Hello, my name is Jhon" | red
+    out < "Hello, my name is Jhon" < red
 }
 else if name == "Doe" {
-    out < "Hello, my name is Doe" | red
+    out < "Hello, my name is Doe" < red
 }
 ```
 
@@ -40,9 +40,9 @@ else if name == "Doe" {
 - Else statements are written in the following format:
 ```Swift
 if name == "Jhon" {
-    out < "Hello, my name is Jhon" | red
+    out < "Hello, my name is Jhon" < red
 }
 else {
-    out < "Hello, my name is not Jhon" | red
+    out < "Hello, my name is not Jhon" < red
 }
 ```
