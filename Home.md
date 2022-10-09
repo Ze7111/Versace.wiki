@@ -51,4 +51,4 @@ python3 verscae.pyc example\\example.v -m
 ## Your done with the installation! Now you can start making your own verscae files!
 ## Remember that the file should be in the same directory as the `verscae.exe` or `verscae` or `verscae.pyc` file.
 ## Read the rest of the documentation [here](docs/DOCUMENTATION.md)
-# If you like this project, please consider giving it a star on GitHub!
+### If you like this project, please consider giving it a star on GitHub!
