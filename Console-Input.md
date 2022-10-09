@@ -8,5 +8,5 @@ in (variable) < (string) < (args)
 - Input arguments are the same as the print arguments.
 - Example:
 ```Swift
-in name < "What is your name? " < green < endl
+in name < "What is your name? " < green < endl < str
 ```
