@@ -1,6 +1,7 @@
 # [Home](#home)
 # [Initial Function](https://github.com/Ze7111/Verscae/wiki/Initial-Function)
 # [Console Output](https://github.com/Ze7111/Verscae/wiki/Console-Output)
+# [Color Console Output](https://github.com/Ze7111/Verscae/wiki/Color-Console-Output)
 # [Console Input](https://github.com/Ze7111/Verscae/wiki/Console-Input)
 # [Variables](https://github.com/Ze7111/Verscae/wiki/Variables)
 # [If, Else If, and else Statements](https://github.com/Ze7111/Verscae/wiki/If,-Else-If,-and-else-Statements)
@@ -10,3 +11,4 @@
 # [Importing](https://github.com/Ze7111/Verscae/wiki/Importing)
 # [Classes](https://github.com/Ze7111/Verscae/wiki/Classes)
 # [Functions](https://github.com/Ze7111/Verscae/wiki/Functions)
+# [Extra Info](https://github.com/Ze7111/Verscae/wiki/Extra-Info)
