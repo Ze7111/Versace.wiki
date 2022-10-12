@@ -8,9 +8,9 @@ include [module_name]
 include [module_name] as [alias]
 ```
 
-### You cannot do this (yet); Importing a specific function from a python pkg module (e.g. numpy)
+### Importing a specific function from a python pkg module (e.g. sleep from time)
 ```swift
-// not yet implemented
+include [sleep] from time
 ```
 
 ### Importing a python file
