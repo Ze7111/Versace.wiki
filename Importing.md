@@ -10,7 +10,7 @@ include [module_name] as [alias]
 
 ### Importing a specific function from a python pkg module (e.g. sleep from time)
 ```swift
-include [sleep] from time
+include [function or class] from [module_name]
 ```
 
 ### Importing a python file
