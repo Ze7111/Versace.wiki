@@ -51,7 +51,7 @@ python3 verscae.pyc example\\example.v -m
 - You can also combine the `-d` and `-m` arguments in any order after the file name.
 
 ## Your done with the installation! Now you can start making your own verscae files!
-## Remember that the file should be in the same directory as the `verscae.exe` or `verscae` or `verscae.pyc` file.
+## Remember that the file should be in the same directory as the `verscae.exe` or `verscae` or `verscae.py` file.
 **OR**
 ## You can add the install directory to PATH
 ## Read the rest of the documentation [here](docs/DOCUMENTATION.md)
