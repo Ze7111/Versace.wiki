@@ -1,4 +1,4 @@
-## This is how Commenting works in Verscae
+## This is how Commenting works in Versace
 ### Comments
 - Comments are written in the following format:
 ```rust
