@@ -1,4 +1,4 @@
-## This is how For Loops works in Verscae
+## This is how For Loops works in Versace
 ### For Loops
 - For loops are written in the following format:
 ```Swift
