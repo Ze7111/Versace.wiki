@@ -1,4 +1,4 @@
-## Code that MUST be in every Verscae file
+## Code that MUST be in every Versace file
 - You must have a `main` function in your code.
 - like this:
 ```Swift
