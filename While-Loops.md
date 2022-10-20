@@ -1,4 +1,4 @@
-## This is how While Loops work in Verscae
+## This is how While Loops work in Versace
 ### While loops
 - The conditions in a while loop can follow the python syntax.
 - While loops are written in the following format:
