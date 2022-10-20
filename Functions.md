@@ -1,4 +1,4 @@
-## This is how Functions works in Verscae
+## This is how Functions works in Versace
 ### Functions
 - Functions are objects that can be called and executed.
 - In verscae, functions can be anywhere in the code.
