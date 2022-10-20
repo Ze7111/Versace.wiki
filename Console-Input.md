@@ -1,4 +1,4 @@
-## This is how Console Input works in Verscae
+## This is how Console Input works in Versace
 ### Input
 - You can get input from the user using the `in` keyword.
 - Type declarations are optional, by default the type is `String`. if you want to change the type, you can do so by adding `< (type)` anywhere after the string.
