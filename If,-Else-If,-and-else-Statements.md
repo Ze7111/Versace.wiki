@@ -1,4 +1,4 @@
-## This is how If, Else If, and else Statements works in Verscae
+## This is how If, Else If, and else Statements works in Versace
 ### If statements
 - The conditions in an if statement can follow the python syntax.
 - By default, the condition is checked for truthiness (if it is not `None` or `False`).
