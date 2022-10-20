@@ -1,4 +1,4 @@
-## This is how Variables works in Verscae
+## This is how Variables works in Versace
 ### Variables
 - Variables are dynamically typed, so you don't have to specify the type, But you can.
 - Variables are written in the following format:
@@ -7,10 +7,17 @@
 ```
 **or**
 ```Swift
-(name):(type) = (value)
+(type) (name) = (value)
 ```
 - Example:
 ```Swift
 name = "Jhon"
-name:str = "Jhon"
+str name = "Jhon"
+```
+
+- Versace also supports private variables, which means that they can only be accessed from inside the class they are defined in.
+- To make a private variable, you just need to add a `!` after the variable name. (you can not specify the type of a private variable)
+- Example:
+```Swift
+name! = "Jhon"
 ```
