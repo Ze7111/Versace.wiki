@@ -1,4 +1,4 @@
-# In Verscae there is native support for color printing, this is thanks to the python module called `rich`
+# In Versace there is native support for color printing, this is thanks to the python module called `rich`
 # How to output with color?
 ```swift
 out < (string) < (color)
@@ -7,7 +7,7 @@ out < (string) < (color)
 ```swift
 out < "[color](text)" < (style)
 ```
-- In Verscae you can also justify your text by doing this:
+- In Versace you can also justify your text by doing this:
 ```swift
 out < (string) < (color) < (justify type)
 ```
