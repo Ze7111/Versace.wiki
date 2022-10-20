@@ -1,4 +1,4 @@
-## This is how Console Output works in Verscae
+## This is how Console Output works in Versace
 ### Printing
 - You can print to the console using the `out` keyword.
 - Printing is written in the following format:
