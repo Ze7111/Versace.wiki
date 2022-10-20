@@ -1,4 +1,4 @@
-## This is how importing works in Verscae
+## This is how importing works in Versace
 ### Importing a python pkg module (e.g. numpy)
 ```swift
 include [module_name]
@@ -10,15 +10,16 @@ include [module_name] as [alias]
 
 ### Importing a specific function from a python pkg module (e.g. sleep from time)
 ```swift
-include [function or class] from [module_name]
+include sleep from time
 ```
+- This will only work for pre-built modules, this will not work for modules that you have created yourself.
 
 ### Importing a python file
 ```swift
 from relative_path include *
 ```
 
-### Importing a Verscae file
+### Importing a Versace file
 ```swift
 from relative_path include *
 ```
