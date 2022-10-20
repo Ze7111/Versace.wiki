@@ -1,4 +1,4 @@
-## This is how Classes works in Verscae
+## This is how Classes works in Versace
 ### Classes
 - Classes are written in the following format:
 - Classes are objects that can be used to create objects.
