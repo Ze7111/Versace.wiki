@@ -10,7 +10,7 @@
 ```powershell
 New-Item "$HOME\versace" -ItemType "directory" -Force
 Invoke-WebRequest "https://github.com/Ze7111/Versace/releases/latest/download/Windows-Versace-4.6.6.zip" -OutFile "$HOME\versace\versace.zip"
-Expand-Archive "$HOME\versace\versace.zip" -DestinationPath "$HOME\versace" -Force
+Expand-Archive "$HOME\versace\versace.zip" -cestinationPath "$HOME\versace" -Force
 Remove-Item "$HOME\versace\versace.zip" -Force
 [Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path", "User") + ";$HOME\versace\Windows-Versace-4.6.6", "User")
 ```
@@ -24,7 +24,7 @@ Remove-Item "$HOME\versace\versace.zip" -Force
 ```bash
 mkdir -p $HOME/versace
 wget -O $HOME/versace/versace.zip
-unzip $HOME/versace/versace.zip -d $HOME/versace
+unzip $HOME/versace/versace.zip -c $HOME/versace
 rm $HOME/versace/versace.zip
 echo "export PATH=$PATH:$HOME/versace/Linux-Versace-4.6.6" >> $HOME/.bashrc
 ```
@@ -42,42 +42,28 @@ echo "export PATH=$PATH:$HOME/versace/Linux-Versace-4.6.6" >> $HOME/.bashrc
 ```bash
 versace example\\example.v 
 ```
-- If you want to decompile a versace file, you can do that by adding `-d` as an argument:
+- If you want to decompile a versace file, you can do that by adding `-c` as an argument:
 ```bash
-versace example\\example.v -d
-```
-- If you want to run a versace file with music and sound effects, you can do that by adding `-m` as an argument:
-```bash
-versace example\\example.v -m
-```
-##
-- **Type the following command to test run a versace file: (for `Linux`)**
-```bash
-versace example\\example.v 
-```
-- If you want to decompile a versace file, you can do that by adding `-d` as an argument:
-```bash
-versace example\\example.v -d
-```
-- If you want to run a versace file with music and sound effects, you can do that by adding `-m` as an argument:
-```bash
-versace example\\example.v -m
-```
-##
-- **Type the following command to test run a versace file: (for `MacOS`)**
-```bash
-python3 versace.pyc example\\example.v 
-```
-- If you want to decompile a versace file, you can do that by adding `-d` as an argument:
-```bash
-python3 versace.pyc example\\example.v -d
-```
-- If you want to run a versace file with music and sound effects, you can do that by adding `-m` as an argument:
-```bash
-python3 versace.pyc example\\example.v -m
+versace example\\example.v -c
 ```
 
-- You can also combine the `-d` and `-m` arguments in any order after the file name.
+- Versace also has a debug mode, which you can use by adding `-d` as an argument:
+```bash
+versace example\\example.v -d
+```
+
+- All arguments are as follows:
+
+Argument | Description
+---|---
+-p | Shows the performance statistics of the program
+-d | Runs the debug mode
+-v | Shows the version of the program
+-h | Shows the help menu
+-o <filename> | Compiles the versace code to a binary exe file
+-c <filename> | Compiles the versace code to a python file
+-cfg | Allows you to edit the config file
+-f | Forces the program to freeze before exiting
 
 ## Your done with the installation! Now you can start making your own versace files!
 ## Remember that the file should be in the same directory as the `versace.exe` or `versace` or `versace.py` file.
