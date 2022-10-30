@@ -21,3 +21,10 @@ str name = "Jhon"
 ```Swift
 name! = "Jhon"
 ```
+
+- Versace also supports constant variables, which means that they can not be changed after they are defined. But they can be accessed from anywhere.
+- To make a constant variable, you just need to add a `const <datatype>` before the variable name.
+- Example:
+```Swift
+const str name = "Jhon"
+```
